@@ -1,0 +1,151 @@
+GPT Prompts Used – Assignment 2
+================================
+Generative AI, NUCES Islamabad
+Instructor: Dr. Akhtar Jamil
+
+────────────────────────────────────────────────────────────────────────────────
+QUESTION 1 – CycleGAN for Person Face Sketches
+────────────────────────────────────────────────────────────────────────────────
+
+Prompt 1 (Architecture design):
+"Explain the CycleGAN architecture in detail. What are the generator and
+discriminator components? How do cycle-consistency loss and identity loss
+work together? What is the purpose of the replay buffer?"
+
+Prompt 2 (Loss functions):
+"What is LSGAN (Least Squares GAN) and why does CycleGAN use it instead of
+the original GAN loss? How does it improve training stability?"
+
+Prompt 3 (Generator architecture):
+"Describe the ResNet-based generator used in CycleGAN. Why does it use
+reflection padding instead of zero padding? How many residual blocks are
+recommended for 256×256 images?"
+
+Prompt 4 (PatchGAN discriminator):
+"What is a PatchGAN discriminator? How does it differ from a standard
+discriminator? Why does it encourage high-frequency sharpness in generated
+images?"
+
+Prompt 5 (Training tips):
+"What are common training instabilities in CycleGAN and how can they be
+mitigated? What role does the image replay buffer play in stabilising
+discriminator training?"
+
+Prompt 6 (Auto-detection heuristic):
+"How can I automatically detect whether an input image is a sketch or a
+real photograph using simple image statistics? What pixel-level features
+distinguish sketches from real photos?"
+
+Prompt 7 (Flask UI):
+"How do I build a Flask web application that accepts image uploads and
+webcam captures, sends them to a PyTorch model for inference, and displays
+the result? How do I handle base64-encoded images in Flask?"
+
+────────────────────────────────────────────────────────────────────────────────
+QUESTION 2 – English-to-Urdu Machine Translation
+────────────────────────────────────────────────────────────────────────────────
+
+Prompt 8 (Transformer architecture):
+"Explain the Transformer architecture from 'Attention is All You Need'
+(Vaswani et al., 2017). What are the encoder and decoder components?
+How does multi-head self-attention work mathematically?"
+
+Prompt 9 (Positional encoding):
+"Why does the Transformer need positional encoding? Explain the sinusoidal
+positional encoding formula. What are the advantages of sinusoidal over
+learned positional encodings?"
+
+Prompt 10 (BPE tokenisation):
+"What is Byte Pair Encoding (BPE) and why is it useful for machine
+translation? How does a shared vocabulary between source and target
+languages help in low-resource translation like English-Urdu?"
+
+Prompt 11 (Noam LR schedule):
+"Explain the Noam learning rate schedule used in the original Transformer
+paper. Why is a warmup phase important for training Transformers? How do
+I implement it in PyTorch?"
+
+Prompt 12 (BLEU score):
+"What is the BLEU score and how is it calculated? What are its limitations
+for evaluating machine translation quality? What BLEU score is considered
+acceptable for English-Urdu translation?"
+
+Prompt 13 (Label smoothing):
+"What is label smoothing in the context of cross-entropy loss for NMT?
+How does it prevent overconfidence and improve generalisation?"
+
+Prompt 14 (mBART fine-tuning):
+"How do I fine-tune facebook/mbart-large-50 for English-to-Urdu translation
+using the Hugging Face Transformers library? What language codes should I
+use for English and Urdu?"
+
+Prompt 15 (Greedy vs beam search):
+"What is the difference between greedy decoding and beam search for
+sequence generation? When should I use each? How does beam size affect
+translation quality and speed?"
+
+────────────────────────────────────────────────────────────────────────────────
+QUESTION 3 – Vision Transformer vs CNN on CIFAR-10
+────────────────────────────────────────────────────────────────────────────────
+
+Prompt 16 (ViT architecture):
+"Explain the Vision Transformer (ViT) architecture from Dosovitskiy et al.
+(2020). How are images converted to patch embeddings? What is the role of
+the [CLS] token? How does positional encoding work for image patches?"
+
+Prompt 17 (Patch size selection):
+"What patch size should I use for a 32×32 CIFAR-10 image in a Vision
+Transformer? What are the trade-offs between smaller and larger patches
+in terms of sequence length and computational cost?"
+
+Prompt 18 (ViT vs CNN inductive bias):
+"Why do CNNs outperform Vision Transformers when trained from scratch on
+small datasets like CIFAR-10? What inductive biases do CNNs have that
+ViTs lack? How does pre-training address this limitation?"
+
+Prompt 19 (ResNet for CIFAR-10):
+"Design a ResNet-style CNN for CIFAR-10 classification. What modifications
+are needed compared to the original ResNet designed for ImageNet? Why
+should I avoid max-pooling in the stem for 32×32 images?"
+
+Prompt 20 (Pre-LN vs Post-LN Transformer):
+"What is the difference between Pre-LN (layer norm before attention) and
+Post-LN (layer norm after attention) in Transformer architectures? Which
+is more stable to train and why?"
+
+Prompt 21 (Evaluation metrics):
+"How do I compute precision, recall, F1-score, and confusion matrix for
+a multi-class classification problem in Python using scikit-learn?
+How should I interpret these metrics for CIFAR-10?"
+
+Prompt 22 (Timm library):
+"How do I use the Timm library to load a pre-trained ViT model and
+fine-tune it on CIFAR-10? What learning rate and number of epochs are
+recommended for fine-tuning?"
+
+Prompt 23 (Data augmentation for CIFAR-10):
+"What data augmentation techniques are most effective for CIFAR-10?
+How do random crop, horizontal flip, and colour jitter affect model
+generalisation? Should I use the same augmentation for ViT and CNN?"
+
+Prompt 24 (Cosine annealing LR):
+"What is cosine annealing learning rate scheduling? How does it compare
+to step decay and linear decay? Why is it commonly used with ViT models?"
+
+────────────────────────────────────────────────────────────────────────────────
+GENERAL / IMPLEMENTATION PROMPTS
+────────────────────────────────────────────────────────────────────────────────
+
+Prompt 25 (Checkpoint resumption):
+"How do I implement checkpoint saving and resumption in PyTorch so that
+training can be interrupted and restarted without losing progress?
+What state should be saved in the checkpoint dictionary?"
+
+Prompt 26 (GPU memory management):
+"What techniques can I use to reduce GPU memory usage when training deep
+learning models? When should I use gradient checkpointing, mixed precision
+training (torch.cuda.amp), or smaller batch sizes?"
+
+Prompt 27 (Reproducibility):
+"How do I ensure reproducible results in PyTorch experiments? What random
+seeds need to be set and where?"

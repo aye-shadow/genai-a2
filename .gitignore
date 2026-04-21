@@ -1,0 +1,221 @@
+# ============================================================================
+# Deep Learning Assignment .gitignore
+# ============================================================================
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── Virtual Environments ────────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+conda-env/
+.conda/
+
+# ── Jupyter Notebook ────────────────────────────────────────────────────────
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ── PyTorch & Deep Learning ─────────────────────────────────────────────────
+# Model checkpoints (keep only the best/final ones)
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+
+# Keep important checkpoints (uncomment if you want to track specific models)
+# !checkpoints/cyclegan/latest.pth
+# !checkpoints/nmt/latest.pth
+# !checkpoints/q3/*_best.pth
+
+# TensorBoard logs
+runs/
+logs/
+tensorboard_logs/
+lightning_logs/
+
+# Weights & Biases
+wandb/
+
+# ── Data & Datasets ─────────────────────────────────────────────────────────
+# Large dataset files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Image datasets (uncomment if datasets are too large)
+# data/q1_dataset/train/
+# data/q1_dataset/test/
+# data/q3_cifar10_dataset/
+
+# Processed data
+*.npy
+*.npz
+*.csv
+*.tsv
+*.json
+*.jsonl
+
+# Keep small essential data files
+!data/bpe_train_corpus.txt
+!data/en_ur_bpe.model
+!data/en_ur_bpe.vocab
+
+# ── IDE & Editors ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── LaTeX (for report) ──────────────────────────────────────────────────────
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.nav
+*.snm
+*.vrb
+
+# Keep the main LaTeX files
+!report/*.tex
+!report/*.bib
+!report/*.cls
+!report/*.sty
+
+# ── Flask Web App ───────────────────────────────────────────────────────────
+instance/
+.webassets-cache
+uploads/
+static/uploads/
+
+# ── System & Temporary Files ────────────────────────────────────────────────
+.tmp/
+temp/
+*.tmp
+*.temp
+*.lock
+*.pid
+
+# ── GPU & CUDA ──────────────────────────────────────────────────────────────
+*.cu.o
+*.ptx
+
+# ── Experiment Results ──────────────────────────────────────────────────────
+results/
+outputs/
+experiments/
+plots/
+figures/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# Keep important result images (uncomment if needed)
+# !results/final_*.png
+# !plots/comparison_*.png
+
+# ── Configuration & Secrets ─────────────────────────────────────────────────
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+config.ini
+secrets.json
+api_keys.txt
+
+# ── Package Managers ────────────────────────────────────────────────────────
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.nox/
+.coverage
+.pytest_cache/
+cover/
+*.cover
+*.py,cover
+.hypothesis/
+
+# ── Documentation Build ─────────────────────────────────────────────────────
+docs/_build/
+.readthedocs.yml
+
+# ── Assignment Specific ─────────────────────────────────────────────────────
+# Submission files
+*.zip
+assignment2_submission.tar.gz
+
+# Large model files (>100MB) - use Git LFS if needed
+# *.bin
+# *.safetensors
+
+# Evaluation outputs
+evaluation_results/
+test_outputs/
+translations/
+generated_images/
+
+# ── Keep Important Files ────────────────────────────────────────────────────
+# Explicitly keep these important files
+!README.md
+!requirements.txt
+!setup.py
+!*.py
+!*.ipynb
+!*.md
+!LICENSE
+
+# ============================================================================
+# Note: Uncomment lines starting with '!' to track specific files
+# Use Git LFS for large model files: git lfs track "*.pth"
+# ============================================================================
