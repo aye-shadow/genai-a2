@@ -152,6 +152,7 @@ temp/
 # ── Experiment Results ──────────────────────────────────────────────────────
 # results/
 data/
+checkpoints/
 outputs/
 experiments/
 plots/
