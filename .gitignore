@@ -157,11 +157,11 @@ outputs/
 experiments/
 plots/
 figures/
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.svg
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.svg
 
 # Keep important result images (uncomment if needed)
 # !results/final_*.png
