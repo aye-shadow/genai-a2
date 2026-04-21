@@ -150,7 +150,7 @@ temp/
 *.ptx
 
 # ── Experiment Results ──────────────────────────────────────────────────────
-results/
+# results/
 outputs/
 experiments/
 plots/
